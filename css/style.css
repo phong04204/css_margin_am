@@ -12,3 +12,21 @@
     background-color: pink;
     display: inline-block;
 }
+
+.buton{
+    text-decoration: none;
+    color: black;
+    background-color:rgb(130, 130, 236);
+    border-radius: 999px;
+    width: 100px;
+    height: 40px;
+    text-align: center;
+display: inline-block;
+padding: 10px;
+box-sizing: border-box;
+margin-top: 30px;
+}
+.buton:hover{
+    color:rgb(130, 130, 236);
+    background-color: black;
+}
